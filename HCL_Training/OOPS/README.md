@@ -64,12 +64,6 @@ java Banking_Account_Management
 
 Java question papers and additional practice materials will be maintained in this section as they are added.
 
-## 👨‍💻 Author
 
-**Praneshwaran S**
-
-GitHub: [@spraneshwaran](https://github.com/spraneshwaran)
-
----
 
 *This collection is continuously updated with new Java exercises and learning materials.*
